@@ -1,28 +1,13 @@
 {
   "evenements": [
     {
-      "titre": "Repair Café",
+      "titre": "Portes Ouvertes",
       "date": "2026-12-12",
-      "heure": "14 h – 17 h",
+      "heure": "11h-12h30",
       "lieu": "Espace Multimédia de la MJC",
-      "texte": "On apporte un objet électronique en panne et on essaie de le réparer ensemble.",
-      "image": "assets/repair-cafe.jpg",
+      "texte": "Portes ouvertes blablablablablablablablablablablablablablablabla",
+      "image": "assets/portesouvertes.jpg",
       "alt": "Soudage lors d'un Repair Café"
     },
-    {
-      "titre": "Sortie jeux vidéo",
-      "date": "2027-01-17",
-      "texte": "Sortie non obligatoire et payante. Détails sur Discord.",
-      "image": "assets/sortie.jpg",
-      "alt": "Sortie jeux vidéo"
-    },
-    {
-      "titre": "Émission de web radio",
-      "date": "2027-02-06",
-      "heure": "11 h",
-      "texte": "Les jeunes prennent le micro et diffusent sur notre web radio.",
-      "image": "assets/webradio.png",
-      "alt": "Web radio"
-    }
   ]
 }
