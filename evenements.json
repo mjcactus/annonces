@@ -9,6 +9,15 @@
       "texte": "Portes ouvertes blablablablablablablablablablablablablablablabla",
       "image": "assets/portes_ouvertes.jpg",
       "alt": "Soudage lors d'un Repair Café"
+    },
+    {
+      "titre": "Portes Ouvertes",
+      "date": "2026-12-12",
+      "heure": "11h-12h30",
+      "lieu": "Espace Multimédia de la MJC",
+      "texte": "Portes ouvertes blablablablablablablablablablablablablablablabla",
+      "image": "assets/portes_ouvertes.jpg",
+      "alt": "Soudage lors d'un Repair Café"
     }
   ]
 }
